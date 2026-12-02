@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+bearinguav/
+data/
+checkpoints/
+runs/
+*.pth
+model.zip

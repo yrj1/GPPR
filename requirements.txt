@@ -1,0 +1,9 @@
+# Match the main training environment; install a PyTorch build for your CUDA runtime.
+numpy==1.26.4
+pandas==2.1.4
+torch==2.1.2
+torchvision==0.16.2
+opencv-python==4.10.0.84
+Pillow==10.2.0
+imgaug==0.4.0
+tqdm==4.66.4

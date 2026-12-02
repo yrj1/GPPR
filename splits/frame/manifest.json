@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "protocol": "frame",
+  "seed": 42,
+  "metadata_csv": "/public/home/yrj123123/uav dw/Bearing-UAV/data/Bearing_UAV_90K/c4m_254k_96bc_b15_s100_v3d/metadata/metadata.csv",
+  "metadata_sha256": "f5e3f1ac3943793da33e7dffee4ff81b3eab05c1a32a5c057c3b79767052c3fa",
+  "meters_per_norm": 32.0,
+  "distance_range_m": [
+    5.0,
+    80.0
+  ],
+  "max_frame_usage_per_split_city": 40,
+  "frame_counts": {
+    "train": 76500,
+    "val": 4500,
+    "test": 9000
+  },
+  "rsb_counts": {
+    "train": {
+      "citya": 225,
+      "cityb": 225,
+      "cityc": 225,
+      "cityd": 225
+    },
+    "val": {
+      "citya": 225,
+      "cityb": 220,
+      "cityc": 223,
+      "cityd": 223
+    },
+    "test": {
+      "citya": 225,
+      "cityb": 225,
+      "cityc": 225,
+      "cityd": 225
+    }
+  },
+  "pair_summary": {
+    "train": {
+      "pairs": 120000,
+      "frames": 73507,
+      "rsbs": 900,
+      "cities": {
+        "citya": 30000,
+        "cityb": 30000,
+        "cityc": 30000,
+        "cityd": 30000
+      }
+    },
+    "val": {
+      "pairs": 6000,
+      "frames": 4388,
+      "rsbs": 868,
+      "cities": {
+        "citya": 1500,
+        "cityb": 1500,
+        "cityc": 1500,
+        "cityd": 1500
+      }
+    },
+    "test": {
+      "pairs": 16000,
+      "frames": 8826,
+      "rsbs": 900,
+      "cities": {
+        "citya": 4000,
+        "cityb": 4000,
+        "cityc": 4000,
+        "cityd": 4000
+      }
+    }
+  },
+  "files_sha256": {
+    "train_frames.json": "f1a04bbcd79336501f54b1833c2a2b666a09c3f9033efcecabe7b45b04faa4da",
+    "coop_train.json": "734e7de6e58e5114dc83953c44b7300b41df3b369983de3a9928a10dd85df3e3",
+    "val_frames.json": "4b1adadafe1e27eb2cc87f4db7c4264568f9a0778c26fce9c8be9c071091dee1",
+    "coop_val.json": "c3254b6d1bfb900c9b077f8c7e75b66420a742a2fd5c0b039b67fb28d3f5e48f",
+    "test_frames.json": "1621e8e4191edd2138421523acc7e875bcd1204bf8181e651df8daf3671d7970",
+    "coop_test.json": "d0742573f6d9dd3b4122c89671f46ea2417c3636e84f2ef436861657b8504373"
+  },
+  "notes": "Main pairs are city-balanced and RSB-round-robin sampled with natural distance/heading distribution."
+}
